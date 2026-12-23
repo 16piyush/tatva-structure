@@ -92,7 +92,6 @@ export default function BlueprintViewerModal({ isOpen, onClose }: BlueprintViewe
           <div className="absolute top-3 left-3 text-[10px] font-mono-tech text-sky-500/40 space-y-0.5">
             <div>SCALE: 1:50 @ A1</div>
             <div>PROJECTION: FIRST ANGLE</div>
-            <div>VERIFIED BY: JA (M.TECH DCE)</div>
           </div>
 
           <div className="w-full max-w-2xl bg-[#091528]/80 border border-sky-500/30 rounded-xl p-6 relative shadow-inner">

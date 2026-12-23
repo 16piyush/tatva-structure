@@ -275,19 +275,6 @@ export default function AboutSection({ onOpenInquiry, onOpenBlueprintModal }: Ab
               </div>
             </div>
 
-            {/* Quick Consultation Ribbon */}
-            <div className="p-4 rounded-sm bg-[#161C27] border border-white/10 flex items-center justify-between text-xs">
-              <div className="flex items-center space-x-3">
-                <div className="w-2 h-2 rounded-full bg-[#F27D26]" />
-                <span className="text-slate-300">
-                  Consultancy under technical direction of <strong className="text-white uppercase font-bold">Jitendra Arya</strong> (M.Tech DCE)
-                </span>
-              </div>
-              <span className="font-mono-tech text-[#F27D26] font-bold uppercase tracking-wider hidden sm:inline text-[11px]">
-                YOU THINK WE MAKE
-              </span>
-            </div>
-
           </div>
 
         </div>

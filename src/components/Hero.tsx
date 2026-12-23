@@ -268,14 +268,6 @@ export default function Hero({ onExploreExpertise, onViewProjects, onOpenInquiry
               </div>
             </div>
 
-            {/* Quick Contact snippet card */}
-            <div className="bg-[#161C27]/80 border border-white/10 rounded-sm p-3.5 flex items-center justify-between text-xs">
-              <div className="text-slate-300">
-                <span className="text-slate-500 font-mono-tech uppercase">DIRECTOR: </span>
-                <span className="font-bold text-white uppercase">Jitendra Arya</span> (M.Tech DCE)
-              </div>
-              <div className="font-mono-tech text-[#F27D26] font-bold text-[11px]">12 YRS EXP</div>
-            </div>
           </div>
 
         </div>

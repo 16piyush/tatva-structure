@@ -815,19 +815,6 @@ export const FOUNDER_TRACK_RECORD: FounderTrackItem[] = [
 
 export const TEAM_MEMBERS: TeamMember[] = [
   {
-    name: 'Jitendra Arya',
-    role: 'Founder / Technical Director',
-    credentials: 'M.Tech. — Structural Engineering, DCE',
-    experience: '12 years of proven expertise in industrial, commercial and special structures.',
-    specialization: [
-      'Industrial & Power Plant Structures',
-      'High-Rise & Special Structures',
-      'Advanced FEA & Earthquake Engineering',
-      'Global Code Application (IS, ACI, Eurocodes)'
-    ],
-    initials: 'JA'
-  },
-  {
     name: 'Kunwar Khalique Ahmad',
     role: 'Structural Engineer',
     credentials: 'M.Tech. — Structural Engineering, DCE',

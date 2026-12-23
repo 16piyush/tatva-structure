@@ -84,7 +84,6 @@ export default function Footer({ onOpenInquiry }: FooterProps) {
 
             <div className="pt-2 text-[11px] font-mono-tech text-slate-400 space-y-1">
               <div>DISCIPLINE: STRUCTURAL ENGINEERING CONSULTANCY</div>
-              <div>TECHNICAL DIRECTOR: JITENDRA ARYA (M.TECH DCE)</div>
             </div>
           </div>
 
